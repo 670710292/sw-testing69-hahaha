@@ -69,6 +69,6 @@
    - Nikola Ilic. (2025). *AWS Outage October 2025: What Caused It and How to Future-Proof Your Business.*
      https://deployflow.co/blog/aws-outage/
 
-   - Amazon Web Services. (2025). *Summary of the Amazon DynamoDB service disruption in the Northern Virginia (US-EAST-1)
-     Region.* https://aws.amazon.com/message/101925/ 
+   - Amazon Web Services. (2025). *Summary of the Amazon DynamoDB service disruption in the Northern Virginia
+     (US-EAST-1) Region.* https://aws.amazon.com/message/101925/ 
 
